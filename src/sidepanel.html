@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes Calculator</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="loading" class="overlay" role="status">Loading Notes Calculator...</div>
+  <div id="error" class="overlay" role="alert" hidden>
+    <div>
+      <p id="error-message"></p>
+      <button id="retry" type="button">Retry</button>
+      <button id="open-app" type="button" hidden>Open Notes Calculator</button>
+    </div>
+  </div>
+  <script src="lib.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

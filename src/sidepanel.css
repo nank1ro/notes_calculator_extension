@@ -1,0 +1,41 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #121212;
+  color: #f2f2f2;
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage, #stage iframe {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background: #121212;
+}
+.overlay[hidden], #open-app[hidden], #retry[hidden] { display: none; }
+#loading { pointer-events: none; }
+#retry, #open-app {
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: #7b2cbf;
+  border: 1px solid #7b2cbf;
+  border-radius: 8px;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+#retry:hover, #open-app:hover { background: #6a22a8; }
+#retry:focus-visible, #open-app:focus-visible {
+  outline: 3px solid #5eead4;
+  outline-offset: 3px;
+}

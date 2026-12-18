@@ -1,0 +1,14 @@
+{
+  "name": "notes-calculator-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension (Manifest V3) that opens Notes Calculator in the side panel.",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "zip": "node scripts/zip.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

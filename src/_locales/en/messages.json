@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Notes Calculator: Calculate Selected Text"
+  },
+  "extDescription": {
+    "message": "Calculate the text you select on any page, and keep quick calculation notes, in Chrome's side panel."
+  },
+  "menuTitle": {
+    "message": "Calculate with Notes Calculator"
+  },
+  "actionTitle": {
+    "message": "Open Notes Calculator"
+  }
+}
